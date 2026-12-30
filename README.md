@@ -1,18 +1,10 @@
 # Fina Zahara: Geophysics Portfolio
 
-Personal portfolio website of Fina Zahara, a geophysicist working in exploration and subsurface evaluation.
+**[View the live portfolio](https://finazaharaa16.github.io/)**
+
+Portfolio of Fina Zahara, a geophysicist working in exploration and subsurface evaluation. It presents six projects, each with its objective, workflow, results and software, followed by experience, skills, organization work, education, training and achievements.
 
 Built with plain HTML, CSS and JavaScript. No build step is needed.
-
-## Sections
-
-- **Education and career at a glance**: degree, training and a timeline of roles
-- **Skills and competencies**: technical skills, software and working strengths
-- **Professional experience**: Pertamina Hulu Energi and Geo Stroom Indonesia
-- **Student projects**: internships, research and leadership
-- **Awards** and **contact**
-
-## Files
 
 | File | What it holds |
 | --- | --- |
@@ -20,7 +12,5 @@ Built with plain HTML, CSS and JavaScript. No build step is needed.
 | `style.css` | Colours, type and layout for phone, tablet and laptop |
 | `script.js` | Mobile menu, figure viewer and copy button |
 | `assets/` | Photos, figures and software logos |
-
-## Editing
-
-To change text, edit `index.html` and commit. To replace a picture, upload a file with the same name to `assets/`. GitHub Pages updates the site within a few minutes.
+| `Fina_Zahara_CV.pdf` | CV in English |
+| `Fina_Zahara_CV_Indonesia.pdf` | CV in Indonesian |
